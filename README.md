@@ -60,12 +60,12 @@ I'm a Senior Frontend Engineer with **7+ years** of experience building producti
 
 | Repo | What it is | Stack |
 |------|-----------|-------|
-| [rn-architecture-patterns](https://github.com/anmolgupta0206/rn-architecture-patterns) | Production-grade RN architecture — offline-first, modular, state mgmt, navigation, monorepo | RN · TS · Redux · Zustand · React Query |
-| [nextjs-performance-playbook](https://github.com/anmolgupta0206/nextjs-performance-playbook) | Real-world Next.js performance patterns — ISR, streaming, bundle optimization | Next.js · TS |
-| [react-design-system](https://github.com/anmolgupta0206/react-design-system) | Component library with Storybook — tokens, variants, accessibility | React · Storybook |
-| [rn-ai-experiments](https://github.com/anmolgupta0206/rn-ai-experiments) | LLM + on-device AI experiments in React Native | RN · OpenAI · Claude API |
-| [dsa-solutions](https://github.com/anmolgupta0206/dsa-solutions) | LeetCode solutions in TypeScript — organized by topic | TypeScript |
-| [til](https://github.com/anmolgupta0206/til) | Today I Learned — short notes from daily engineering work | All |
+| [rn-architecture-patterns](https://github.com/anmolgupta0206/rn-architecture-patterns) ✅ | Production-grade RN architecture — offline-first, modular, state mgmt, navigation, monorepo | RN · TS · Redux · Zustand · React Query |
+| [nextjs-performance-playbook](https://github.com/anmolgupta0206/nextjs-performance-playbook) ⛔️ | Real-world Next.js performance patterns — ISR, streaming, bundle optimization | Next.js · TS |
+| [react-design-system](https://github.com/anmolgupta0206/react-design-system) ⛔️ | Component library with Storybook — tokens, variants, accessibility | React · Storybook |
+| [rn-ai-experiments](https://github.com/anmolgupta0206/rn-ai-experiments) ⛔️ | LLM + on-device AI experiments in React Native | RN · OpenAI · Claude API |
+| [dsa-solutions](https://github.com/anmolgupta0206/dsa-solutions) ⛔️ | LeetCode solutions in TypeScript — organized by topic | TypeScript |
+| [til](https://github.com/anmolgupta0206/til) ⛔️ | Today I Learned — short notes from daily engineering work | All |
 
 ---
 
